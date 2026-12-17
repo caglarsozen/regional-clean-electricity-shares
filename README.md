@@ -4,6 +4,20 @@ Reproducible analysis and verification code for regional clean-electricity share
 
 The question is whether every allowed assignment of measured energy to uses supports a specified source share. Netting opposite directions can preserve balance at every node while removing a feasible assignment. The threshold in these tests is 25%. This is a retrospective accounting study. No issued certificate, contemporaneous release or unobserved source label is treated as ground truth.
 
+## Supplement S6 (R12)
+
+[Download Supplement_S6_R12.zip](./Supplement_S6_R12.zip?raw=true) · [SHA-256 checksum](./Supplement_S6_R12.sha256)
+
+How few consecutive, balanced accounts preserve the hourly 25% classifications of both Danish zones? In 2021 the minimum was 284 accounts across 265 eligible dates. The best daily choices from the regular grid and the adapted Ward hierarchy each used 300. No 2020 date passed the locked data checks. A simpler adjacent merge rule matched the minimum on all 1,262 dates in an exploratory comparison. These are retrospective results about record counts. They do not measure agency decisions, costs or bytes.
+
+Unpack [R5](./Replication_R5.zip?raw=true), [S4](./Supplement_S4_R8.zip?raw=true), [S5](./Supplement_S5_R10.zip?raw=true) and S6 together in a new directory. Use Python 3.13 with the R5 dependencies, assertions enabled and time-zone data for Europe/Copenhagen. From the parent of `daily/`, `earlier/`, `decision_study/`, `field_r10/` and `release12/`, run
+
+~~~console
+python release12/rebuild.py
+~~~
+
+This rebuilds Table 10 and the underlying comparisons offline. See `release12/README.md` for data versions, checks and interpretation. The 2020–2021 observations are from [Energinet, Energi Data Service](https://www.energidataservice.dk/) under [CC BY 4.0](https://www.energidataservice.dk/terms-and-conditions).
+
 ## Supplement S5 (R10)
 
 [Download Supplement_S5_R10.zip](./Supplement_S5_R10.zip?raw=true) · [SHA-256 checksum](./Supplement_S5_R10.sha256)
@@ -86,7 +100,7 @@ The 2025 Danish inputs are credited to [Energinet, Energi Data Service](https://
 
 ## Earlier analysis in the repository root
 
-The root scripts below reproduce the earlier analysis independently. Use the linked R5 package above for the complete article, including Table 9.
+The root scripts below reproduce the earlier analysis independently. Use R5 for Tables 1–9 and Figures 1–4, then follow the S6 instructions for Table 10.
 
 ### Run the offline checks
 
