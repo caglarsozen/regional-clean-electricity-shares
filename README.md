@@ -4,6 +4,21 @@ Reproducible analysis and verification code for regional clean-electricity share
 
 The question is whether every allowed assignment of measured energy to uses supports a specified source share. Netting opposite directions can preserve balance at every node while removing a feasible assignment. The threshold in these tests is 25%. This is a retrospective accounting study. No issued certificate, contemporaneous release or unobserved source label is treated as ground truth.
 
+## Supplement S2 (R6)
+
+[Download Supplement_S2_R6.zip](./Supplement_S2_R6.zip?raw=true) · [SHA-256 checksum](./Supplement_S2_R6.sha256)
+
+S2 extends the R5 package below. Extract both archives into the same folder so that `screening/`, `earlier/` and `daily/` are siblings. From that folder, run
+
+~~~console
+python screening/compare.py
+python screening/sensitivity.py
+~~~
+
+These offline checks use the Python standard library. The first reproduces the five screening rules on all 1,851 positive daily net claims in two separate study frames. The second compares the daily bounds at all positive integer percentage thresholds. The exercise is exploratory. The primary threshold remains 25%.
+
+For a new optimization run, see `screening/README.md` inside S2 for dependency versions, the required US provider input and the `--recompute` option. The R5 archive remains unchanged.
+
 ## R5 replication package
 
 [Download Replication_R5.zip](./Replication_R5.zip?raw=true) · [SHA-256 checksum](./Replication_R5.sha256)
