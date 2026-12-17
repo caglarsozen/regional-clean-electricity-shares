@@ -4,6 +4,22 @@ Reproducible analysis and verification code for regional clean-electricity share
 
 The question is whether every allowed assignment of measured energy to uses supports a specified source share. Netting opposite directions can preserve balance at every node while removing a feasible assignment. The threshold in these tests is 25%. This is a retrospective accounting study. No issued certificate, contemporaneous release or unobserved source label is treated as ground truth.
 
+## Supplement S3 (R7)
+
+[Download Supplement_S3_R7.zip](./Supplement_S3_R7.zip?raw=true) · [SHA-256 checksum](./Supplement_S3_R7.sha256)
+
+S3 compares the Danish accounts with hourly technology and routing declarations for 2025. Extract S3 and [Replication_R5.zip](./Replication_R5.zip?raw=true) together so that `operator_study/`, `earlier/` and `daily/` are siblings. With the packages in `earlier/requirements.txt`, run the following offline from the parent folder.
+
+~~~console
+python operator_study/assess.py
+python operator_study/bridge.py
+python operator_study/verify.py
+~~~
+
+The daily shares are the authors' reconstructions. They do not establish that an operator issued an incorrect certificate or changed a decision. The transfer comparison concerns domestic Danish wind and solar. The two outcome counts have different denominators.
+
+Source for the transformed hourly data and records: [Energinet, Energi Data Service](https://www.energidataservice.dk/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We joined, filtered and aggregated the series and computed bounds and daily estimates. See `operator_study/README.md` for dataset links, coverage, the optional raw-data check and limitations. S3 can be run independently of S2. The R5 and S2 archives are unchanged.
+
 ## Supplement S2 (R6)
 
 [Download Supplement_S2_R6.zip](./Supplement_S2_R6.zip?raw=true) · [SHA-256 checksum](./Supplement_S2_R6.sha256)
