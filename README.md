@@ -4,6 +4,20 @@ Reproducible analysis and verification code for regional clean-electricity share
 
 The question is whether every allowed assignment of measured energy to uses supports a specified source share. Netting opposite directions can preserve balance at every node while removing a feasible assignment. The threshold in these tests is 25%. This is a retrospective accounting study. No issued certificate, contemporaneous release or unobserved source label is treated as ground truth.
 
+## Supplement S5 (R10)
+
+[Download Supplement_S5_R10.zip](./Supplement_S5_R10.zip?raw=true) · [SHA-256 checksum](./Supplement_S5_R10.sha256)
+
+How much does the order of review matter after both rules first clear all guaranteed claims? This comparison uses 2022 Danish settlement and exchange records and the 2023 records from S4. It reports results per date file and per claim, including a tie in the exploratory 2022 comparison at equal claim counts. The separate offline review tool has no institutional case data. Its checks cannot validate actual decisions, the origin of labels or whether a complete batch was available when a selection was made.
+
+Extract [R5](./Replication_R5.zip?raw=true), [S4](./Supplement_S4_R8.zip?raw=true) and S5 together. From the parent of `daily/`, `earlier/`, `decision_study/` and `field_r10/`, run the following command with the R5 dependencies and Copenhagen time-zone data.
+
+~~~console
+python field_r10/run.py
+~~~
+
+This regenerates 14 outputs offline. See `field_r10/README.md` for the design and `field_r10/FIELD.md` for the scope of paired review. Source data from [Energinet, Energi Data Service](https://www.energidataservice.dk/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We compressed the responses, aligned hours, screened dates and calculated bounds, rankings and review outcomes. No provider endorsement is implied.
+
 ## Supplement S4 (R8)
 
 [Download Supplement_S4_R8.zip](./Supplement_S4_R8.zip?raw=true) · [SHA-256 checksum](./Supplement_S4_R8.sha256)
