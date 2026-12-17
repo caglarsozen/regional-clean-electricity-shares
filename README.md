@@ -4,6 +4,22 @@ Reproducible analysis and verification code for regional clean-electricity share
 
 The question is whether every allowed assignment of measured energy to uses supports a specified source share. Netting opposite directions can preserve balance at every node while removing a feasible assignment. The threshold in these tests is 25%. This is a retrospective accounting study. No issued certificate, contemporaneous release or unobserved source label is treated as ground truth.
 
+## Supplement S4 (R8)
+
+[Download Supplement_S4_R8.zip](./Supplement_S4_R8.zip?raw=true) · [SHA-256 checksum](./Supplement_S4_R8.sha256)
+
+Which date files should an auditor open first? This retrospective comparison uses Danish settlement and exchange records from 2023. The ranking rules use the same monthly number of date files. Hourly bounds determine whether a regional share is guaranteed within the model. The decisions are constructed for the study. They are not recorded certificate approvals or rulings by a registry.
+
+Extract S4 and [Replication_R5.zip](./Replication_R5.zip?raw=true) into one folder so that `decision_study/`, `earlier/` and `daily/` are siblings. With Python 3.13 and Europe/Copenhagen time-zone data, run the following command from that folder.
+
+~~~console
+python decision_study/run.py
+~~~
+
+This single offline command rebuilds all eight outputs. S2 and S3 are optional for this step. See `decision_study/README.md` for the design, frozen inputs, later sensitivity analysis and decision definitions.
+
+Data source: [Energinet, Energi Data Service](https://www.energidataservice.dk/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We compressed the two responses, matched hours and zones, screened dates and calculated the accounts and rankings. Energinet has not endorsed the analysis. All earlier archives are unchanged.
+
 ## Supplement S3 (R7)
 
 [Download Supplement_S3_R7.zip](./Supplement_S3_R7.zip?raw=true) · [SHA-256 checksum](./Supplement_S3_R7.sha256)
