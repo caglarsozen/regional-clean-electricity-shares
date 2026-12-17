@@ -1,0 +1,202 @@
+{
+  "202501_Generation_MD.csv": {
+    "bytes": 752579,
+    "download_utc": "2026-12-17T05:17:30.402309+00:00",
+    "etag": "0x8DD86912FC61B84",
+    "last_modified": "Mon, 28 Apr 2025 20:13:48 GMT",
+    "sha256": "275ad8fef86fedfdc5ab040ef75b85fe7e29366da5e9e56bdceb87c5f39f4835",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/202501_Generation_MD.csv"
+  },
+  "202501_Grid_export.csv": {
+    "bytes": 3608829,
+    "download_utc": "2026-12-17T05:17:29.454822+00:00",
+    "etag": "0x8DD8690D0006B08",
+    "last_modified": "Mon, 28 Apr 2025 20:11:07 GMT",
+    "sha256": "68b045493fdfe25f6c25c6fb13ef572048f55949a9c4686eb8f829677741d64b",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_export/202501_Grid_export.csv"
+  },
+  "202501_Grid_import.csv": {
+    "bytes": 1983690,
+    "download_utc": "2026-12-17T05:17:27.772221+00:00",
+    "etag": "0x8DD8690F91F63CB",
+    "last_modified": "Mon, 28 Apr 2025 20:12:16 GMT",
+    "sha256": "99dd93a8186a761c50fce69641364cf86c5b1ec6c1dcef73273a4ff84fb1622f",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import/202501_Grid_import.csv"
+  },
+  "202501_HVDC_flows.csv": {
+    "bytes": 62974,
+    "download_utc": "2026-12-17T05:17:25.861437+00:00",
+    "etag": "0x8DD8690B9C95C3E",
+    "last_modified": "Mon, 28 Apr 2025 20:10:30 GMT",
+    "sha256": "0f59ceb2678e2c18fa17494a3cca1fae611349f5b5e237e502fe7e4d81ef98f3",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/HVDC_Flows/202501_HVDC_flows.csv"
+  },
+  "202502_Generation_MD.csv": {
+    "bytes": 688669,
+    "download_utc": "2026-12-17T05:17:36.973131+00:00",
+    "etag": "0x8DD60D04740FCE7",
+    "last_modified": "Tue, 11 Mar 2025 19:09:42 GMT",
+    "sha256": "11f95c5ae625b17968d72cb9ff19705d3e871c2f746fc6eece3172a928b2b81c",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/202502_Generation_MD.csv"
+  },
+  "202502_Grid_export.csv": {
+    "bytes": 3260166,
+    "download_utc": "2026-12-17T05:17:36.036191+00:00",
+    "etag": "0x8DD60D00341EDC9",
+    "last_modified": "Tue, 11 Mar 2025 19:07:48 GMT",
+    "sha256": "46871aca952e346efac4b4b32555b991010844f3731ce86c92bc1005f2d6d893",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_export/202502_Grid_export.csv"
+  },
+  "202502_Grid_import.csv": {
+    "bytes": 1790250,
+    "download_utc": "2026-12-17T05:17:34.133557+00:00",
+    "etag": "0x8DD60D01D55692D",
+    "last_modified": "Tue, 11 Mar 2025 19:08:31 GMT",
+    "sha256": "c6b200d3a82741444eab404f4edbf5efb95cda920ee2fadeb8c394b225972b81",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import/202502_Grid_import.csv"
+  },
+  "202502_HVDC_flows.csv": {
+    "bytes": 55997,
+    "download_utc": "2026-12-17T05:17:31.313296+00:00",
+    "etag": "0x8DD60CFF5722967",
+    "last_modified": "Tue, 11 Mar 2025 19:07:24 GMT",
+    "sha256": "2f3fc68f7daf5cc6671969f4cebc5622b66d79a74de18f924524a59d6132ae2a",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/HVDC_Flows/202502_HVDC_flows.csv"
+  },
+  "202503_Generation_MD.csv": {
+    "bytes": 775832,
+    "download_utc": "2026-12-17T05:17:42.091679+00:00",
+    "etag": "0x8DD77A2708B12B0",
+    "last_modified": "Wed, 09 Apr 2025 20:09:31 GMT",
+    "sha256": "6aaf2e1e5ae43c3a92e83148a8a114f33fc4ee46faf182e5163683b1b6f3d677",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/202503_Generation_MD.csv"
+  },
+  "202503_Grid_export.csv": {
+    "bytes": 3591881,
+    "download_utc": "2026-12-17T05:17:41.111304+00:00",
+    "etag": "0x8DD77A225C1621D",
+    "last_modified": "Wed, 09 Apr 2025 20:07:25 GMT",
+    "sha256": "59998ef80bc7d40f477483bfedff1316cd607941b97c4d9829125f62bdd53863",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_export/202503_Grid_export.csv"
+  },
+  "202503_Grid_import.csv": {
+    "bytes": 1998825,
+    "download_utc": "2026-12-17T05:17:39.178144+00:00",
+    "etag": "0x8DD77A241D086D1",
+    "last_modified": "Wed, 09 Apr 2025 20:08:12 GMT",
+    "sha256": "0ef1602751dae1bc370544fe053920a80e810cf7535a67d15acd86de0c12fe54",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import/202503_Grid_import.csv"
+  },
+  "202503_HVDC_flows.csv": {
+    "bytes": 62648,
+    "download_utc": "2026-12-17T05:17:37.897214+00:00",
+    "etag": "0x8DD77A217A36481",
+    "last_modified": "Wed, 09 Apr 2025 20:07:02 GMT",
+    "sha256": "deec419e641fedd935a5919a5e7ce177f083f26ac74b1b740e7e7b53b477a40f",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/HVDC_Flows/202503_HVDC_flows.csv"
+  },
+  "202504_Generation_MD.csv": {
+    "bytes": 748711,
+    "download_utc": "2026-12-17T05:17:47.180392+00:00",
+    "etag": "0x8DD8F3665D96794",
+    "last_modified": "Fri, 09 May 2025 20:16:35 GMT",
+    "sha256": "1cf662555326815425772084c6cecf923fe80fb80fb2fc449a734628d9f839b2",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/202504_Generation_MD.csv"
+  },
+  "202504_Grid_export.csv": {
+    "bytes": 3471196,
+    "download_utc": "2026-12-17T05:17:46.217622+00:00",
+    "etag": "0x8DD8F35F7B3C44F",
+    "last_modified": "Fri, 09 May 2025 20:13:30 GMT",
+    "sha256": "968ce81e49dcd71d9a49d05240e71efba7007854bfdbe064d6b5f1a65ec6a449",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_export/202504_Grid_export.csv"
+  },
+  "202504_Grid_import.csv": {
+    "bytes": 1944414,
+    "download_utc": "2026-12-17T05:17:44.315633+00:00",
+    "etag": "0x8DD8F3627A1CC21",
+    "last_modified": "Fri, 09 May 2025 20:14:51 GMT",
+    "sha256": "b4298cf2f32b1bf770f42c6324daf0b2b66868f9441063d2a54974ec8badfe03",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import/202504_Grid_import.csv"
+  },
+  "202504_HVDC_flows.csv": {
+    "bytes": 61701,
+    "download_utc": "2026-12-17T05:17:43.014527+00:00",
+    "etag": "0x8DD8F35DF0F96EC",
+    "last_modified": "Fri, 09 May 2025 20:12:49 GMT",
+    "sha256": "aa471dc843166528f3eb1395b715a2b48b692fa94d4b011acc25560cc46819b6",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/HVDC_Flows/202504_HVDC_flows.csv"
+  },
+  "202505_Generation_MD.csv": {
+    "bytes": 770947,
+    "download_utc": "2026-12-17T05:17:52.230367+00:00",
+    "etag": "0x8DDA9251FA44E98",
+    "last_modified": "Wed, 11 Jun 2025 20:18:26 GMT",
+    "sha256": "34a83a5b026d45cf3222b95f071f0a30ba7a27ba53a6ca2da4627332a776633d",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/202505_Generation_MD.csv"
+  },
+  "202505_Grid_export.csv": {
+    "bytes": 3603535,
+    "download_utc": "2026-12-17T05:17:51.267168+00:00",
+    "etag": "0x8DDA924A93E5E29",
+    "last_modified": "Wed, 11 Jun 2025 20:15:07 GMT",
+    "sha256": "9c8dd504d1b52721ae631fa6ab74965f9c9b2baf2cb1d6862de8adf4bb471ec0",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_export/202505_Grid_export.csv"
+  },
+  "202505_Grid_import.csv": {
+    "bytes": 2031548,
+    "download_utc": "2026-12-17T05:17:49.393751+00:00",
+    "etag": "0x8DDA924DBE64CDA",
+    "last_modified": "Wed, 11 Jun 2025 20:16:32 GMT",
+    "sha256": "7a1f5e955eaf7cfe2a4560a2d8d7dac094aa465f8f9a6dc067a030e8e96da607",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import/202505_Grid_import.csv"
+  },
+  "202505_HVDC_flows.csv": {
+    "bytes": 63369,
+    "download_utc": "2026-12-17T05:17:48.099501+00:00",
+    "etag": "0x8DDA9248FC8D896",
+    "last_modified": "Wed, 11 Jun 2025 20:14:25 GMT",
+    "sha256": "52f65e2feb50c9b06ebb618b59754472a0e5cdd623d7856afc0927cf0a2fcc34",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/HVDC_Flows/202505_HVDC_flows.csv"
+  },
+  "202506_Generation_MD.csv": {
+    "bytes": 755752,
+    "download_utc": "2026-12-17T05:17:57.705700+00:00",
+    "etag": "0x8DDBF25C6AE36E3",
+    "last_modified": "Wed, 09 Jul 2025 20:18:32 GMT",
+    "sha256": "ccb1045ecb096cb904197e597765def1c94a5195dbe3dfb52ce58a537c0bc25d",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/202506_Generation_MD.csv"
+  },
+  "202506_Grid_export.csv": {
+    "bytes": 3483031,
+    "download_utc": "2026-12-17T05:17:56.706052+00:00",
+    "etag": "0x8DDBF254F6A471B",
+    "last_modified": "Wed, 09 Jul 2025 20:15:12 GMT",
+    "sha256": "914ea67c3a4d6b3ab64089a8392713267abd7bab891bf48384b544cf83edaa37",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_export/202506_Grid_export.csv"
+  },
+  "202506_Grid_import.csv": {
+    "bytes": 1993220,
+    "download_utc": "2026-12-17T05:17:54.752239+00:00",
+    "etag": "0x8DDBF2583ABA7A0",
+    "last_modified": "Wed, 09 Jul 2025 20:16:40 GMT",
+    "sha256": "3108339aaf3af7b477cb557a52dabad1a2d7e78303d31f022304203520189883",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import/202506_Grid_import.csv"
+  },
+  "202506_HVDC_flows.csv": {
+    "bytes": 61624,
+    "download_utc": "2026-12-17T05:17:53.145883+00:00",
+    "etag": "0x8DDBF25350B7197",
+    "last_modified": "Wed, 09 Jul 2025 20:14:28 GMT",
+    "sha256": "967af7974640a57a7ae4ba61cbf3da63fa4dd0ca815fcf6170d4d98342914ddd",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/HVDC_Flows/202506_HVDC_flows.csv"
+  },
+  "20261201_NetworkSupplyPointsTable.csv": {
+    "bytes": 449816,
+    "download_utc": "2026-12-17T05:17:24.942537+00:00",
+    "etag": "0x8DF4FC9CBA4894E",
+    "last_modified": "Tue, 01 Dec 2026 16:40:23 GMT",
+    "sha256": "228682eca00d2972b5519418b808cfba03b732d281c052fc7da3a757ae773958",
+    "url": "https://www.emi.ea.govt.nz/Wholesale/Datasets/MappingsAndGeospatial/NetworkSupplyPointsTable/20261201_NetworkSupplyPointsTable.csv"
+  }
+}
