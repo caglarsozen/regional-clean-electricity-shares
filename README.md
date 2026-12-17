@@ -4,7 +4,30 @@ Reproducible analysis and verification code for regional clean-electricity share
 
 The question is whether every allowed assignment of measured energy to uses supports a specified source share. Netting opposite directions can preserve balance at every node while removing a feasible assignment. The threshold in these tests is 25%. This is a retrospective accounting study. No issued certificate, contemporaneous release or unobserved source label is treated as ground truth.
 
-## Run the offline checks
+## R5 replication package
+
+[Download Replication_R5.zip](./Replication_R5.zip?raw=true) · [SHA-256 checksum](./Replication_R5.sha256)
+
+The complete R5 package for *When Can Regional Clean-Electricity Shares Be Certified?* regenerates **Tables 1–9 and Figures 1–4**. Download the linked ZIP, extract it into a fresh directory and use Python 3.13 with the dependencies listed in `earlier/requirements.txt`. From the folder containing `rebuild.py`, run
+
+~~~console
+python rebuild.py
+~~~
+
+The command checks the included files and rebuilds the exhibits offline. The archive has two study folders.
+
+- `earlier/` reproduces Tables 1–8 and the four figures from the [original release](https://github.com/caglarsozen/regional-clean-electricity-shares/tree/1972b8d0076a4cd6b380f51d33a8696dd1033cc6).
+- `daily/` contains Supplement S1, the daily decisions, exclusions, verification code and the input files for Denmark in 2025. Its README provides commands for Table 9 and the separate provider-level checks.
+
+The daily study counts apparent passes unsupported by the hourly accounts at a 25% threshold. The US comparison covers 61 targets and 9,699 eligible target-days. The Danish comparison covers two zones and 666 eligible zone-days. The rates among positive claims are 53/1,699 and 5/152, respectively. The earlier overlapping daily and six-hour examples do not enter those denominators. The figures describe the specified accounting tests. They cannot measure a global rate or an operator's actual reporting errors.
+
+The 2025 Danish inputs are credited to [Energinet, Energi Data Service](https://www.energidataservice.dk/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The authors derived the daily accounts and results. No provider endorsement is implied. The US and New Zealand source files remain with their providers. Both study folders give access instructions and version checks.
+
+## Earlier analysis in the repository root
+
+The root scripts below reproduce the earlier analysis independently. Use the linked R5 package above for the complete article, including Table 9.
+
+### Run the offline checks
 
 Use Python 3.13 with the package versions in requirements.txt and the IANA time zone database. Run in a fresh checkout using an environment in which the dependencies are already available. Do not disable assertions. The following command verifies the compressed output files, restores them under results/, recreates the eight editable tables and four PDF plots and checks the plotted quantities, cases, thresholds, precision and labels. It makes no network requests. LaTeX is unnecessary.
 
@@ -14,7 +37,7 @@ python replay.py
 
 The numerical software was tested with Python 3.13.3. Each program runs in sequence with a 290-second timeout and one numerical thread. The script refuses to restore a different CSV on top of an existing result. To recheck results after a new calculation, use `python replay.py exhibits`. In a different computing environment, the last digits of floating-point quantities and graphics metadata may vary.
 
-## What to check
+### What to check
 
 - The original California and Danish panels comprise 70 regional days and 280 six-hour blocks nested in those days. Three daily and one shorter signed passes were unresolved hourly. The overlapping observations cannot estimate an error rate elsewhere. The results are sensitive to calendar boundaries and the list of designated sources.
 - The later New Zealand application is separate. For wind and solar, signed netting excluded a feasible hourly endpoint on 268 of 362 island-days while leaving the 25% free-allocation decision unchanged. Under proportional sharing two shorter observations change on 31 May 2025. They cease to change under the exploratory label sensitivity.
@@ -31,7 +54,7 @@ The numerical software was tested with Python 3.13.3. Each program runs in seque
 | nz_blocks, nz_stress | Both islands and source lists at five resolutions. Local start minus one means a day. Other starts are 00, 06, 12 and 18. J uses half-hour directions, H nets within an hour, G pools hourly directions, N nets across the block, G30 pools native directions. Energy is kWh. l and u are amounts, pl and pu are proportional-sharing amounts. +, - and ? denote pass, fail and open. WS means wind and solar. WSHG includes hydro and geothermal as well. |
 | nz_summary, nz_stress_summary | Counts for each pair of resolutions under free allocation and mixing. The stress rule frees all labels at each point and period with a mismatch between injection and estimated production. |
 
-## Recompute from provider files
+### Recompute from provider files
 
 The offline path above is a check on derived results. To rerun the physical-account reconstruction, first restore the supplied comparison records with `python replay.py restore`. Preserve the exact source paths and versions below. inputs.sha256 and nz/manifest.json pin the vintages. New downloads can differ even when the provider's name is unchanged. A changed input is a distinct replication.
 
@@ -59,6 +82,6 @@ python replay.py exhibits
 
 The first six months of 2025 have 8,690 half hours in Pacific/Auckland. Injected and withdrawn quantities are recorded separately at Haywards and Benmore. Assign each delivered transfer using the receiving meter. Count Tiwai only in grid offtake. The target is grid offtake, excluding energy consumed behind that boundary. Match estimated plant labels at each connection and time up to the smaller of total plant output and metered injection. Unmatched injection can take either label. The two fixed label lists do not trace battery charge. The independent check reads the files using CSV strings, cross-checks fuel with technology codes, enumerates four cuts, solves for feasible signed label transfer, and compares a separate matrix solution for mixing. The local output audit/nz_verification.json records these checks.
 
-## Scope and provenance
+### Scope and provenance
 
 Original scripts were developed with AI assistance. Their tests verify accounting results conditional on the supplied data and definitions. Revisions, missing provider series and institutional interpretations require separate assessment. The code and data do not establish compliance with a procurement program. Raw files remain subject to provider terms. No third-party data licence is implied by the availability of this repository.
