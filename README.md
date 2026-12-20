@@ -26,7 +26,7 @@ Source of the four 2025 Form EIA-930 balance and interchange files is the [U.S. 
 
 [Download Supplement_S6_R12.zip](./Supplement_S6_R12.zip?raw=true) · [SHA-256 checksum](./Supplement_S6_R12.sha256)
 
-How few consecutive, balanced accounts preserve the hourly 25% classifications of both Danish zones? In 2021 the minimum was 284 accounts across 265 eligible dates. The best daily choices from the regular grid and the adapted Ward hierarchy each used 300. No 2020 date passed the locked data checks. A simpler adjacent merge rule matched the minimum on all 1,262 dates in an exploratory comparison. These are retrospective results about record counts. They do not measure agency decisions, costs or bytes.
+How few consecutive, balanced accounts preserve the hourly 25% classifications of both Danish zones? In 2021 the minimum was 284 accounts across 265 eligible dates. The regular grid used 309 and the adapted Ward hierarchy used 305. Choosing the smaller count on each date used 300. No 2020 date passed the locked data checks. A simpler adjacent merge rule matched the minimum on all 1,262 dates in an exploratory comparison. These are retrospective results about record counts. They do not measure agency decisions, costs or bytes.
 
 Unpack [R5](./Replication_R5.zip?raw=true), [S4](./Supplement_S4_R8.zip?raw=true), [S5](./Supplement_S5_R10.zip?raw=true) and S6 together in a new directory. Use Python 3.13 with the R5 dependencies, assertions enabled and time-zone data for Europe/Copenhagen. From the parent of `daily/`, `earlier/`, `decision_study/`, `field_r10/` and `release12/`, run
 
@@ -114,7 +114,7 @@ The command checks the included files and rebuilds the exhibits offline. The arc
 
 The daily study counts apparent passes unsupported by the hourly accounts at a 25% threshold. The US comparison covers 61 targets and 9,699 eligible target-days. The Danish comparison covers two zones and 666 eligible zone-days. The rates among positive claims are 53/1,699 and 5/152, respectively. The earlier overlapping daily and six-hour examples do not enter those denominators. The figures describe the specified accounting tests. They cannot measure a global rate or an operator's actual reporting errors.
 
-The 2025 Danish inputs are credited to [Energinet, Energi Data Service](https://www.energidataservice.dk/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The authors derived the daily accounts and results. No provider endorsement is implied. The US and New Zealand source files remain with their providers. Both study folders give access instructions and version checks.
+The 2025 Danish inputs are credited to [Energinet, Energi Data Service](https://www.energidataservice.dk/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The authors derived the daily accounts and results. No provider endorsement is implied. For R5, the 2024 US and the New Zealand source files remain with their providers. Both study folders give access instructions and version checks.
 
 ## Earlier analysis in the repository root
 
