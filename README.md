@@ -4,6 +4,26 @@ Reproducible analysis and verification code for regional clean-electricity share
 
 The question is whether every allowed assignment of measured energy to uses supports a specified source share. Netting opposite directions can preserve balance at every node while removing a feasible assignment. The threshold in these tests is 25%. This is a retrospective accounting study. No issued certificate, contemporaneous release or unobserved source label is treated as ground truth.
 
+## Supplement S8 (R16)
+
+[Download Supplement_S8_R16.zip](./Supplement_S8_R16.zip?raw=true) · [SHA-256 checksum](./Supplement_S8_R16.sha256) · [Prepare S1 from R5](./prepare_s8.py)
+
+This exploratory extension checks which hourly accounts must be inspected, even if the reader knows how the summary was produced. In the primary 2025 US reconstruction, exact directional totals required checking 94 of 364 study files. Reporting net transfers and rounding cancellations up to 1,000 MWh required 192. The alternative reconciliation required 94 and 193. A neighbour rule attained both minima. If the same hours are stored in indivisible monthly files, all twelve are needed. These tests concern information and file access, not the accuracy of administrative certification.
+
+S8 also checks exact directional volumes for Danish zones, the effects of the 2025 demand boundary and balance tolerance, 2020 exclusions, and the concentration of reporting savings. It reproduces Tables 12 and D.13. All outcomes were already known when designing these exploratory checks.
+
+### Offline replay of S8 from this repository
+
+Use a checkout or download the files from the same commit. Keep the original ZIPs for [R5](./Replication_R5.zip?raw=true), [S2](./Supplement_S2_R6.zip?raw=true), [S3](./Supplement_S3_R7.zip?raw=true), [S6](./Supplement_S6_R12.zip?raw=true), [S7](./Supplement_S7_R14.zip?raw=true) and S8 beside `prepare_s8.py`. Start in that directory, using a clean extraction directory for S8. The helper reconstructs the original standalone S1 from the 30 files in R5's `daily/` directory and verifies its SHA-256. If you already have the standalone S1 from the journal package, it verifies it in place. No data download or login is needed during replay.
+
+~~~console
+python prepare_s8.py
+python -m zipfile -e Supplement_S8_R16.zip S8
+python S8/rebuild.py .
+~~~
+
+Tested with CPython 3.13.3. Recompressing S1 requires compatible zlib output. The verified standalone S1 is an alternative. The default demonstration requires only the standard library. To check the 53,487 daily bounds and 775 additional flow calculations with a second solver, use `python S8/rebuild.py . --dinic` with NumPy and SciPy. The S8 README documents the inputs, units, assumptions and all eleven outputs. Keep the ZIPs unopened for these commands. The following sections describe separate upstream analyses.
+
 ## Supplement S7 (R14)
 
 [Download Supplement_S7_R14.zip](./Supplement_S7_R14.zip?raw=true) · [SHA-256 checksum](./Supplement_S7_R14.sha256)
