@@ -1,8 +1,26 @@
 # Regional clean-electricity shares
 
-Reproducible analysis and verification code for regional clean-electricity shares, directional power flows and temporal netting in California, Denmark and New Zealand.
+Reproducible analysis and verification code for regional clean-electricity shares, directional power flows and temporal netting in the United States, Denmark and New Zealand.
 
 The question is whether every allowed assignment of measured energy to uses supports a specified source share. Netting opposite directions can preserve balance at every node while removing a feasible assignment. The threshold in these tests is 25%. This is a retrospective accounting study. No issued certificate, contemporaneous release or unobserved source label is treated as ground truth.
+
+## Supplement S7 (R14)
+
+[Download Supplement_S7_R14.zip](./Supplement_S7_R14.zip?raw=true) · [SHA-256 checksum](./Supplement_S7_R14.sha256)
+
+Which hourly files must a reader open to check all positive daily net claims? Under the specified release of cancellation ceilings, 94 of 364 dates required hourly inspection in the primary US replay. The neighbour rule matched the full network on every one of the 3,832 claims. Changing the reconciliation retained the count of 94 but replaced 12 dates. The experiment concerns access to constructed daily files. It does not measure an agency's decision accuracy or labour costs.
+
+**Extract S7 into its own empty folder, separate from R5 and S2–S6.** The two folders have different scripts named `rebuild.py`. To reproduce Table 11 and the checks offline, use Python 3.13.3 with NumPy 2.5.5, SciPy 1.18.1 and pandas 2.3.3. Leave assertions enabled. Run the following from the S7 folder.
+
+~~~console
+python rebuild.py
+python rawcheck.py --rerun
+python localproof.py --rerun
+~~~
+
+See the enclosed README for the 15 reproducible outputs, solver checks, independent CSV parsing and exploratory comparisons. The optional 2024 comparison uses a separate GridEmissions input. For that comparison place the verified `EIA930_2024_Jan_Jun_elec.csv` in `processed/` beside `screening/` at the root of the extracted R5 and S2 files, even if a copy already exists under `daily/processed/`. After the above commands run `python rerun/historical.py PATH_TO_R5_AND_S2` from S7. Use the absolute path to the common parent of `processed/` and `screening/`.
+
+Source of the four 2025 Form EIA-930 balance and interchange files is the [U.S. Energy Information Administration](https://www.eia.gov/electricity/gridmonitor/) (December 2026 release, retrieved 18 December 2026). See the [data definitions](https://www.eia.gov/electricity/930-content/about.html) and [reuse terms](https://www.eia.gov/about/copyrights_reuse.php). The accounts, comparison rules and interpretations are the authors' own.
 
 ## Supplement S6 (R12)
 
